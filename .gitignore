@@ -79,6 +79,10 @@ datasets/**/*.jpeg
 datasets/**/*.png
 datasets/**/*.mp4
 datasets/**/*.avi
+datasets/**/*.zip
+datasets/coco128.zip
+datasets/coco_annotations/annotations_trainval2017.zip
+datasets/dataset.v1i.coco.zip
 
 # Results output (generated at runtime)
 results/measurements/*.csv
