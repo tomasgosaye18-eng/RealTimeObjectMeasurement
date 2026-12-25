@@ -1,0 +1,95 @@
+# =============================================================================
+# Real-Time Object Detection and Measurement — .gitignore
+# =============================================================================
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+.eggs/
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Environment variables
+.env
+!.env.example
+
+# Logs
+logs/*.log
+logs/*.txt
+
+# Pytest cache
+.pytest_cache/
+.cache/
+*.pytest_ini
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# IDE / editor specific
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*~
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Jupyter Notebooks (not used in this project but common in CV work)
+.ipynb_checkpoints/
+*.ipynb
+
+# Model weights and large binary files (download separately)
+models/*.pt
+models/*.pth
+models/*.weights
+models/*.onnx
+models/*.tflite
+
+# Dataset files (large; managed separately)
+datasets/**/*.jpg
+datasets/**/*.jpeg
+datasets/**/*.png
+datasets/**/*.mp4
+datasets/**/*.avi
+
+# Results output (generated at runtime)
+results/measurements/*.csv
+results/measurements/*.json
+results/images/*.jpg
+results/images/*.png
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Rope (Python refactoring library)
+.ropeproject

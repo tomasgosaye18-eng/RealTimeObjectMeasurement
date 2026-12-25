@@ -1,0 +1,24 @@
+{
+  "profile_id": "cal_20261222_191522_112713",
+  "name": "f-2cm",
+  "method": "scale",
+  "created_at": "2026-12-22T19:15:22.112762",
+  "unit": "cm",
+  "reference_length": 10.0,
+  "reference_pixel_length": 811.0887744260797,
+  "pixels_per_unit": 81.10887744260796,
+  "homography": null,
+  "inverse_homography": null,
+  "source_image_size": [
+    640,
+    640
+  ],
+  "plane_size": null,
+  "validation": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "metrics": {}
+  },
+  "status": "valid"
+}

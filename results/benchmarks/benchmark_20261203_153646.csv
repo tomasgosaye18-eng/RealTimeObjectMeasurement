@@ -1,0 +1,7 @@
+name,image_dimensions,detection_method,device,warmup_iterations,iterations,avg_ms,median_ms,min_ms,max_ms,fps,skipped,skip_reason,timestamp
+preprocessing,640x480,contour,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3,20,1.077,0.862,0.811,1.883,928.3,False,,2026-12-03T15:36:45.941037
+segmentation,640x480,contour,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3,20,5.919,5.921,5.087,6.749,168.95,False,,2026-12-03T15:36:46.078711
+contour_detection,640x480,contour,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3,20,0.338,0.338,0.304,0.395,2956.74,False,,2026-12-03T15:36:46.092595
+measurement,640x480,contour,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3,20,0.073,0.07,0.068,0.095,13633.27,False,,2026-12-03T15:36:46.112213
+yolo_inference,640x480,yolo,n/a,3,0,0.0,0.0,0.0,0.0,0.0,True,YOLO weights not found,2026-12-03T15:36:46.135977
+full_pipeline,640x480,contour,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3,20,8.469,8.428,7.758,9.726,118.08,False,,2026-12-03T15:36:46.344422

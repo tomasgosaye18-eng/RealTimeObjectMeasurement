@@ -1,0 +1,61 @@
+{
+  "profile_id": "cal_20261203_091842_662756",
+  "name": "perspective_cm",
+  "method": "perspective",
+  "created_at": "2026-12-03T09:18:42.662787",
+  "unit": "cm",
+  "reference_length": null,
+  "reference_pixel_length": null,
+  "pixels_per_unit": null,
+  "homography": [
+    [
+      0.047727272727272736,
+      0.0,
+      -4.772727272727274
+    ],
+    [
+      0.0,
+      0.0825000021192763,
+      -4.9500001271565885
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "inverse_homography": [
+    [
+      20.95238095238095,
+      0.0,
+      100.00000000000001
+    ],
+    [
+      0.0,
+      12.121211809840037,
+      60.00000000000013
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_image_size": null,
+  "plane_size": [
+    800,
+    600
+  ],
+  "validation": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "metrics": {
+      "correspondence_count": 4,
+      "reprojection_error": 3.814697341765661e-07,
+      "inlier_count": 4,
+      "point_count": 4
+    }
+  },
+  "status": "valid"
+}

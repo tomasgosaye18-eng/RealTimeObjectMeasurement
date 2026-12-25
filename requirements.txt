@@ -1,0 +1,54 @@
+# =============================================================================
+# Real-Time Object Detection and Measurement — Python Dependencies
+# =============================================================================
+# Install with:  pip install -r requirements.txt
+# =============================================================================
+
+# ----------------------------------------------------------------------------
+# Phase 1 — Core dependencies (install now)
+# ----------------------------------------------------------------------------
+
+# Computer vision and image processing
+opencv-python>=4.9.0
+
+# Numerical computing
+numpy>=1.26.0
+
+# Data visualization and plotting
+matplotlib>=3.8.0
+
+# Desktop GUI framework
+PySide6>=6.6.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Testing framework
+pytest>=8.0.0
+pytest-cov>=4.1.0
+pytest-qt>=4.3.0
+
+# ----------------------------------------------------------------------------
+# Phase 2–12 — Future dependencies (do NOT install in Phase 1)
+# ----------------------------------------------------------------------------
+# Uncomment each section when the corresponding phase begins.
+
+# Phase 8 — YOLO deep learning integration
+ultralytics>=8.1.0
+
+# Phase 8 — Deep learning backend (installed automatically by ultralytics)
+# torch>=2.2.0
+# torchvision>=0.17.0
+
+# Phase 10 — Measurement data management
+pandas>=2.2.0
+openpyxl>=3.1.0
+
+# Phase 10 — Database management
+sqlalchemy>=2.0.0
+
+# Phase 10 — Report generation
+reportlab>=4.0.0
+
+# Phase 11 — System resource monitoring (CPU / memory)
+psutil>=5.9.0
